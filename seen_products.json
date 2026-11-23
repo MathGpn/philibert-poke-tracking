@@ -1,6 +1,6 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-11-18T17:18:33+01:00",
+  "updated_at": "2026-11-23T15:17:17+01:00",
   "products": {
     "184034": {
       "id": "184034",
@@ -10,45 +10,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": false,
-      "stock_quantity": 4,
+      "stock_quantity": 3,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-18T17:18:33+01:00"
-    },
-    "184149": {
-      "id": "184149",
-      "name": "Pokémon - Deck Combat 30 ans – Mentali‑ex",
-      "url": "https://www.philibertnet.com/fr/pokemon/184149-pokemon-deck-combat-30e-anniversaire-mentaliex-2100001427870.html",
-      "price": null,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": -16,
-      "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-18T17:18:33+01:00"
-    },
-    "184148": {
-      "id": "184148",
-      "name": "Pokémon - Deck Combat 30 ans – Noctali‑ex",
-      "url": "https://www.philibertnet.com/fr/pokemon/184148-pokemon-deck-combat-30e-anniversaire-noctaliex-2100001427856.html",
-      "price": null,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": -16,
-      "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-18T17:18:33+01:00"
-    },
-    "184744": {
-      "id": "184744",
-      "name": "Pokémon 30 ans - Coffret Collection avec Figurine Mewtwo",
-      "url": "https://www.philibertnet.com/fr/pokemon/184744-pokemon-30-ans-coffret-collection-avec-figurine-mewtwo-2100001434496.html",
-      "price": null,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": -71,
-      "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-18T17:18:33+01:00"
+      "last_seen": "2026-11-23T15:17:17+01:00"
     }
   }
 }
