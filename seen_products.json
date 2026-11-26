@@ -1,6 +1,6 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-11-24T15:23:09+01:00",
+  "updated_at": "2026-11-26T13:24:44+01:00",
   "products": {
     "184034": {
       "id": "184034",
@@ -12,19 +12,7 @@
       "preorder": false,
       "stock_quantity": 3,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-24T15:23:09+01:00"
-    },
-    "183882": {
-      "id": "183882",
-      "name": "Pokémon - 30 ans : Pokébox 30e Anniversaire Amphinobi-ex",
-      "url": "https://www.philibertnet.com/fr/pokemon/183882-pokemon-30-ans-pokebox-30e-anniversaire-amphinobi-ex-2100001413828.html",
-      "price": 32.95,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": false,
-      "stock_quantity": 0,
-      "first_seen": "2026-11-24T15:23:09+01:00",
-      "last_seen": "2026-11-24T15:23:09+01:00"
+      "last_seen": "2026-11-26T13:24:44+01:00"
     }
   }
 }
