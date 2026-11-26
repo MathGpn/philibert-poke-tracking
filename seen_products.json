@@ -1,6 +1,6 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-11-26T13:24:44+01:00",
+  "updated_at": "2026-11-26T15:19:44+01:00",
   "products": {
     "184034": {
       "id": "184034",
@@ -12,7 +12,19 @@
       "preorder": false,
       "stock_quantity": 3,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-26T13:24:44+01:00"
+      "last_seen": "2026-11-26T15:19:44+01:00"
+    },
+    "184748": {
+      "id": "184748",
+      "name": "Pokémon 30 ans - Coffret Ultra Premium Noctali (descellé)",
+      "url": "https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html",
+      "price": 289.95,
+      "availability": "Indisponible",
+      "purchasable": false,
+      "preorder": true,
+      "stock_quantity": -51,
+      "first_seen": "2026-11-26T15:19:44+01:00",
+      "last_seen": "2026-11-26T15:19:44+01:00"
     }
   }
 }
