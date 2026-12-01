@@ -1,6 +1,6 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-11-26T15:19:44+01:00",
+  "updated_at": "2026-12-01T15:23:16+01:00",
   "products": {
     "184034": {
       "id": "184034",
@@ -10,9 +10,21 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": false,
-      "stock_quantity": 3,
+      "stock_quantity": null,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-11-26T15:19:44+01:00"
+      "last_seen": "2026-12-01T15:23:16+01:00"
+    },
+    "183081": {
+      "id": "183081",
+      "name": "Pokémon 30 ans - Bundle 6 Boosters",
+      "url": "https://www.philibertnet.com/fr/pokemon/183081-bundle-6-boosters-196214145221.html",
+      "price": 49.95,
+      "availability": "En stock",
+      "purchasable": true,
+      "preorder": true,
+      "stock_quantity": null,
+      "first_seen": "2026-12-01T15:23:16+01:00",
+      "last_seen": "2026-12-01T15:23:16+01:00"
     },
     "184748": {
       "id": "184748",
@@ -22,9 +34,9 @@
       "availability": "Indisponible",
       "purchasable": false,
       "preorder": true,
-      "stock_quantity": -51,
+      "stock_quantity": null,
       "first_seen": "2026-11-26T15:19:44+01:00",
-      "last_seen": "2026-11-26T15:19:44+01:00"
+      "last_seen": "2026-12-01T15:23:16+01:00"
     }
   }
 }
