@@ -1,6 +1,6 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-12-11T15:20:25+01:00",
+  "updated_at": "2026-12-14T19:23:00+01:00",
   "products": {
     "184034": {
       "id": "184034",
@@ -12,7 +12,7 @@
       "preorder": false,
       "stock_quantity": 2,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "184149": {
       "id": "184149",
@@ -22,9 +22,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 11,
+      "stock_quantity": 5,
       "first_seen": "2026-12-10T15:24:46+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "183081": {
       "id": "183081",
@@ -34,9 +34,21 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": false,
-      "stock_quantity": 357,
+      "stock_quantity": 334,
       "first_seen": "2026-12-01T15:23:16+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
+    },
+    "184745": {
+      "id": "184745",
+      "name": "Pokémon 30 ans - Coffret Collection avec Figurine Mew",
+      "url": "https://www.philibertnet.com/fr/pokemon/184745-pokemon-30-ans-coffret-collection-avec-figurine-mew-196214145450.html",
+      "price": 49.95,
+      "availability": "En stock",
+      "purchasable": true,
+      "preorder": false,
+      "stock_quantity": 6,
+      "first_seen": "2026-12-14T19:23:00+01:00",
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "184744": {
       "id": "184744",
@@ -46,9 +58,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 107,
+      "stock_quantity": 94,
       "first_seen": "2026-12-04T15:30:38+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "183080": {
       "id": "183080",
@@ -58,9 +70,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 109,
+      "stock_quantity": 94,
       "first_seen": "2026-12-03T15:24:41+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "185357": {
       "id": "185357",
@@ -70,9 +82,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 48,
+      "stock_quantity": 21,
       "first_seen": "2026-12-11T15:20:25+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     },
     "185360": {
       "id": "185360",
@@ -82,57 +94,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 41,
+      "stock_quantity": 13,
       "first_seen": "2026-12-11T15:20:25+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
-    },
-    "181759": {
-      "id": "181759",
-      "name": "Pokémon - 30 ans : Coffret Dresseur d'Elite (boite descellée)",
-      "url": "https://www.philibertnet.com/fr/pokemon/181759-pokemon-30-ans-coffret-dresseur-d-elite-boite-descellee-196214144835.html",
-      "price": 89.94996,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": false,
-      "stock_quantity": 0,
-      "first_seen": "2026-12-09T13:23:58+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
-    },
-    "184148": {
-      "id": "184148",
-      "name": "Pokémon - Deck Combat 30 ans – Noctali‑ex",
-      "url": "https://www.philibertnet.com/fr/pokemon/184148-pokemon-deck-combat-30e-anniversaire-noctaliex-2100001427856.html",
-      "price": 29.95,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": 0,
-      "first_seen": "2026-12-10T15:24:46+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
-    },
-    "184746": {
-      "id": "184746",
-      "name": "Pokémon 30 ans - Coffret Premium Métamorph",
-      "url": "https://www.philibertnet.com/fr/pokemon/184746-pokemon-30-ans-coffret-premium-metamorph-196214145450.html",
-      "price": 64.95,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": 0,
-      "first_seen": "2026-12-09T15:24:10+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
-    },
-    "184748": {
-      "id": "184748",
-      "name": "Pokémon 30 ans - Coffret Ultra Premium Noctali (descellé)",
-      "url": "https://www.philibertnet.com/fr/pokemon/184748-pokemon-30-ans-coffret-ultra-premium-noctali-descelle-196214155398.html",
-      "price": 289.95,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": -47,
-      "first_seen": "2026-11-26T15:19:44+01:00",
-      "last_seen": "2026-12-11T15:20:25+01:00"
+      "last_seen": "2026-12-14T19:23:00+01:00"
     }
   }
 }
