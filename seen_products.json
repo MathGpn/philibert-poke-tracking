@@ -1,18 +1,42 @@
 {
   "query": "pokémon 30 ans",
-  "updated_at": "2026-12-15T14:53:48+01:00",
+  "updated_at": "2026-12-15T17:18:44+01:00",
   "products": {
     "184034": {
       "id": "184034",
       "name": "Pokemon - 30th Celebration - Premium Deck Set Mentali & Noctali",
       "url": "https://www.philibertnet.com/fr/pokemon/184034-pokemon-30th-celebration-premium-deck-set-mentali-noctali-4521329462189.html",
-      "price": 239.95,
+      "price": 219.95,
       "availability": "En stock",
       "purchasable": true,
       "preorder": false,
-      "stock_quantity": 2,
+      "stock_quantity": 7,
       "first_seen": "2026-11-17T18:14:32+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
+    },
+    "181759": {
+      "id": "181759",
+      "name": "Pokémon - 30 ans : Coffret Dresseur d'Elite",
+      "url": "https://www.philibertnet.com/fr/pokemon/181759-pokemon-30-ans-coffret-dresseur-d-elite-boite-descellee-196214144835.html",
+      "price": 79.95,
+      "availability": "En stock",
+      "purchasable": true,
+      "preorder": false,
+      "stock_quantity": 290,
+      "first_seen": "2026-12-15T17:18:44+01:00",
+      "last_seen": "2026-12-15T17:18:44+01:00"
+    },
+    "181754": {
+      "id": "181754",
+      "name": "Pokémon - 30 ans : Pack deux Boosters - Evoli",
+      "url": "https://www.philibertnet.com/fr/pokemon/181754-pokemon-balladur-chirac-30-ans-evoli-2100001405960.html",
+      "price": 17.94996,
+      "availability": "En stock",
+      "purchasable": true,
+      "preorder": false,
+      "stock_quantity": 59,
+      "first_seen": "2026-12-15T17:18:44+01:00",
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "184149": {
       "id": "184149",
@@ -22,9 +46,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 3,
+      "stock_quantity": 2,
       "first_seen": "2026-12-10T15:24:46+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "183081": {
       "id": "183081",
@@ -34,9 +58,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": false,
-      "stock_quantity": 307,
+      "stock_quantity": 275,
       "first_seen": "2026-12-01T15:23:16+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "184745": {
       "id": "184745",
@@ -48,7 +72,7 @@
       "preorder": false,
       "stock_quantity": 6,
       "first_seen": "2026-12-14T19:23:00+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "184744": {
       "id": "184744",
@@ -58,9 +82,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 87,
+      "stock_quantity": 94,
       "first_seen": "2026-12-04T15:30:38+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "184748": {
       "id": "184748",
@@ -70,9 +94,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 16,
+      "stock_quantity": 9,
       "first_seen": "2026-12-15T14:53:48+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "183080": {
       "id": "183080",
@@ -82,9 +106,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 88,
+      "stock_quantity": 56,
       "first_seen": "2026-12-03T15:24:41+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     },
     "185357": {
       "id": "185357",
@@ -94,21 +118,9 @@
       "availability": "En stock",
       "purchasable": true,
       "preorder": true,
-      "stock_quantity": 5,
+      "stock_quantity": 4,
       "first_seen": "2026-12-11T15:20:25+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
-    },
-    "185360": {
-      "id": "185360",
-      "name": "Pokémon 30 ans - Tripack - Collection Autocollant Noadkoko d’Alola",
-      "url": "https://www.philibertnet.com/fr/pokemon/185360-pokemon-30-ans-tripack-collection-autocollant-noadkoko-dalola-2100001438821.html",
-      "price": 24.948,
-      "availability": "Indisponible",
-      "purchasable": false,
-      "preorder": true,
-      "stock_quantity": 0,
-      "first_seen": "2026-12-11T15:20:25+01:00",
-      "last_seen": "2026-12-15T14:53:48+01:00"
+      "last_seen": "2026-12-15T17:18:44+01:00"
     }
   }
 }
